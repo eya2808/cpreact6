@@ -1,0 +1,19 @@
+.list{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0 20px;
+    box-sizing: border-box;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    
+}
+.card{
+    width: 300px;
+    border: 1px solid rgb(131, 244, 39);
+    border-radius: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+}
